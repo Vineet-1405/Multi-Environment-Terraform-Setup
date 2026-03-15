@@ -1,0 +1,24 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# variables
+*.tfvars
+*.tfvars.json
+
+# logs
+*.log
+crash.log
+
+# environment
+.env
+
+# editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
